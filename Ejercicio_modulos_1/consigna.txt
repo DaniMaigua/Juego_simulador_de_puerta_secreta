@@ -1,0 +1,24 @@
+Ejercicio 1 - Módulos
+
+
+Consigna: Simulador de Puerta con Clave Secreta
+Objetivo
+Usar módulos, funciones, bucles, y condicionales. El programa debe permitir al usuario abrir, cerrar, y cambiar la clave de una puerta virtual.
+
+Estructura del Programa
+puerta.py: Módulo con funciones para:
+Ver el estado de la puerta (abierta o cerrada)
+Abrir la puerta (sólo si la clave es correcta)
+Cerrar la puerta
+Cambiar la clave (si la clave actual es correcta)
+
+main.py: Muestra el menú y controla el flujo del programa llamando a las funciones del módulo puerta.py.
+Detalles y Reglas
+Al iniciar el programa, la puerta está cerrada y la clave por defecto es "1234".
+El usuario puede:
+Ver si la puerta está abierta o cerrada.
+Intentar abrir la puerta ingresando una clave.
+Cerrar la puerta.
+Cambiar la clave actual (debe ingresar la clave antigua para hacerlo).
+No se puede usar listas ni métodos como .replace(), .split(), etc.
+Solo se permite el uso de variables tipo string y booleans para controlar el estado.
